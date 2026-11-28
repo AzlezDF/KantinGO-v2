@@ -30,7 +30,8 @@
   "env": {
     "APP_NAME": "KantinGO",
     "APP_ENV": "production",
-    "APP_DEBUG": "false",
+    "APP_DEBUG": "true",
+    "APP_URL": "https://kantingo-v2-ekvkn0f3n-daffialhammani-5124.vercel.app",
     "APP_KEY": "base64:ECfU66yIYtCdxqY9bbCKu05Yv62gjlRHzzO6q54G9KE=",
     "APP_CONFIG_CACHE": "/tmp/config.php",
     "APP_EVENTS_CACHE": "/tmp/events.php",
