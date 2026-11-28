@@ -1,7 +1,7 @@
 {
   "version": 2,
   "framework": null,
-  "buildCommand": "curl -sS https://getcomposer.org/installer | php && php composer.phar install --no-dev --optimize-autoloader && npm install && npm run build",
+  "buildCommand": "npm install && npm run build",
   "functions": {
     "api/index.php": {
       "runtime": "vercel-php@0.7.3"

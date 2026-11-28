@@ -14,13 +14,13 @@
 /.zed
 /auth.json
 /node_modules
-/public/build
+# /public/build  -- included for Vercel deployment
 /public/fonts-manifest.dev.json
 /public/hot
 /public/storage
 /storage/*.key
 /storage/pail
-/vendor
+# /vendor  -- included for Vercel deployment
 _ide_helper.php
 Homestead.json
 Homestead.yaml
